@@ -15,6 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="../../计算模板/?-*.json" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <ProjectReference Include="..\..\src\TorchlightBuild.Core\TorchlightBuild.Core.csproj" />
   </ItemGroup>
 

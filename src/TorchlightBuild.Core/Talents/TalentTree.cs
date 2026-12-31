@@ -96,7 +96,7 @@ public sealed class TalentTreeNode
         int requiredPoints,
         string icon,
         string description,
-        string? prerequisiteId = null)
+        string? prerequisiteId = null, bool isMirrorOnly = false)
     {
         if (string.IsNullOrWhiteSpace(id))
         {
@@ -127,7 +127,7 @@ public sealed class TalentTreeNode
             throw new ArgumentException($"小型天赋 {id} 不应有前置节点。", nameof(prerequisiteId));
         }
 
-        if (kind != TalentNodeKind.Small && string.IsNullOrWhiteSpace(prerequisiteId))
+        if (!isMirrorOnly && kind != TalentNodeKind.Small && string.IsNullOrWhiteSpace(prerequisiteId))
         {
             throw new ArgumentException($"{TalentTreeRules.KindName(kind)} {id} 必须声明前置节点。", nameof(prerequisiteId));
         }
@@ -146,6 +146,7 @@ public sealed class TalentTreeNode
         RequiredPoints = requiredPoints;
         Icon = icon;
         Description = description ?? string.Empty;
+        IsMirrorOnly = isMirrorOnly;
         PrerequisiteId = string.IsNullOrWhiteSpace(prerequisiteId) ? null : prerequisiteId;
     }
 
@@ -157,6 +158,9 @@ public sealed class TalentTreeNode
 
     /// <summary>节点类型。</summary>
     public TalentNodeKind Kind { get; }
+
+    /// <summary>仅在逆像覆盖时存在的空位映射点。</summary>
+    public bool IsMirrorOnly { get; }
 
     /// <summary>该节点可投入的最大点数（3 / 1）。</summary>
     public int MaxPoints { get; }

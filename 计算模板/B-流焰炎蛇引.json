@@ -1,0 +1,2089 @@
+{
+  "formatVersion": 1,
+  "appVersion": "0.1.0.0",
+  "exportedAt": "2026-12-31T06:21:59.158Z",
+  "character": {
+    "heroId": "Wisdom_of_The_Gods",
+    "level": 96,
+    "selectedTraitIds": [
+      "1100011",
+      "1100012",
+      "1100021"
+    ],
+    "memories": [
+      {
+        "kind": 1,
+        "rarity": "Pinnacle",
+        "baseAffixId": "memory.origin.base.damage",
+        "baseRatio": 1,
+        "inherent": [
+          {
+            "affixId": "memory.origin.inherent.movement-speed",
+            "tierIndex": 0,
+            "ratio": 0.5
+          },
+          {
+            "affixId": "memory.origin.inherent.spell-block-chance",
+            "tierIndex": 2,
+            "ratio": 0
+          }
+        ],
+        "random": [
+          {
+            "affixId": "memory.origin.random.aggravate-effect",
+            "tierIndex": 1,
+            "ratio": 1
+          },
+          {
+            "affixId": "memory.origin.random.armor",
+            "tierIndex": 1,
+            "ratio": 0.5
+          }
+        ],
+        "revivalAffixId": null
+      },
+      {
+        "kind": 2,
+        "rarity": "Pinnacle",
+        "baseAffixId": "memory.discipline.base.armor",
+        "baseRatio": 1,
+        "inherent": [
+          {
+            "affixId": "memory.discipline.inherent.reap-recovery-speed",
+            "tierIndex": 0,
+            "ratio": 0.875
+          },
+          {
+            "affixId": "memory.discipline.inherent.aggravate-effect",
+            "tierIndex": 1,
+            "ratio": 0.75
+          }
+        ],
+        "random": [
+          {
+            "affixId": "memory.discipline.random.aggravate-effect",
+            "tierIndex": 1,
+            "ratio": 0.6
+          },
+          {
+            "affixId": "memory.discipline.random.dot-damage",
+            "tierIndex": 0,
+            "ratio": 0.3
+          }
+        ],
+        "revivalAffixId": "500100400",
+        "baseBonusPct": 60,
+        "revivalRatio": 0
+      },
+      {
+        "kind": 3,
+        "rarity": "Pinnacle",
+        "baseAffixId": "memory.progress.base.movement-speed",
+        "baseRatio": 1,
+        "inherent": [
+          {
+            "affixId": "memory.progress.inherent.armor",
+            "tierIndex": 0,
+            "ratio": 0
+          },
+          {
+            "affixId": "memory.progress.inherent.max-energy-shield",
+            "tierIndex": 2,
+            "ratio": 1
+          }
+        ],
+        "random": [
+          {
+            "affixId": "memory.progress.random.fire-damage",
+            "tierIndex": 0,
+            "ratio": 0.2
+          },
+          {
+            "affixId": "memory.progress.random.armor",
+            "tierIndex": 0,
+            "ratio": 0.6666666666666666
+          }
+        ],
+        "revivalAffixId": null
+      }
+    ],
+    "baseTraitMemory": null,
+    "rage": 100,
+    "isBerserk": true,
+    "missingLifePercent": 0,
+    "berserkElapsedSeconds": 0,
+    "recentRageGained": 0
+  },
+  "equipment": {
+    "library": [
+      {
+        "key": "manual-0",
+        "kind": "normal",
+        "typeId": "scepter",
+        "baseId": "dark-gaze-scepter",
+        "itemLevel": 100,
+        "legendaryEntryTiers": [],
+        "legendaryEntryRolls": [],
+        "legendaryEntryChoiceIds": [],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": [
+          {
+            "category": "Base",
+            "slot": 0,
+            "affixId": "equipment.scepter.base.1503401",
+            "tier": "2",
+            "rollValues": [
+              18
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 0,
+            "affixId": "equipment.scepter.prefix.115340280",
+            "tier": "0",
+            "rollValues": [
+              3
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 1,
+            "affixId": "equipment.scepter.prefix.140340780",
+            "tier": "0",
+            "rollValues": [
+              354
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 2,
+            "affixId": "equipment.scepter.prefix.130340380",
+            "tier": "0",
+            "rollValues": [
+              0.24,
+              1
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 0,
+            "affixId": "equipment.scepter.suffix.140340180",
+            "tier": "0",
+            "rollValues": [
+              320,
+              590
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 1,
+            "affixId": "equipment.scepter.suffix.140341780",
+            "tier": "0",
+            "rollValues": [
+              64
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 2,
+            "affixId": "equipment.scepter.suffix.140340280",
+            "tier": "0",
+            "rollValues": [
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "key": "manual-1",
+        "kind": "normal",
+        "typeId": "scepter",
+        "baseId": "dark-gaze-scepter",
+        "itemLevel": 100,
+        "legendaryEntryTiers": [],
+        "legendaryEntryRolls": [],
+        "legendaryEntryChoiceIds": [],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": [
+          {
+            "category": "Base",
+            "slot": 0,
+            "affixId": "equipment.scepter.base.1503408",
+            "tier": "2",
+            "rollValues": [
+              8
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 0,
+            "affixId": "equipment.scepter.prefix.115340580",
+            "tier": "0",
+            "rollValues": [
+              3
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 1,
+            "affixId": "equipment.scepter.prefix.130340080",
+            "tier": "0",
+            "rollValues": [
+              3
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 2,
+            "affixId": "equipment.scepter.prefix.130340380",
+            "tier": "0",
+            "rollValues": [
+              0.23,
+              1
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 0,
+            "affixId": "equipment.scepter.suffix.140340180",
+            "tier": "0",
+            "rollValues": [
+              320,
+              590
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 1,
+            "affixId": "equipment.scepter.suffix.140341780",
+            "tier": "0",
+            "rollValues": [
+              58
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 2,
+            "affixId": "equipment.scepter.suffix.116340380",
+            "tier": "0",
+            "rollValues": [
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "key": "manual-2",
+        "kind": "legendary",
+        "typeId": "suns-embrace",
+        "baseId": "fallen-knight-helmet",
+        "itemLevel": 90,
+        "legendaryEntryTiers": [
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        "legendaryEntryRolls": [
+          [
+            3652
+          ],
+          [
+            47
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            100
+          ]
+        ],
+        "legendaryEntryChoiceIds": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": []
+      },
+      {
+        "key": "manual-3",
+        "kind": "normal",
+        "typeId": "str-chest-armor",
+        "baseId": "rangers-rag",
+        "itemLevel": 100,
+        "legendaryEntryTiers": [],
+        "legendaryEntryRolls": [],
+        "legendaryEntryChoiceIds": [],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": [
+          {
+            "category": "Base",
+            "slot": 0,
+            "affixId": "equipment.str-chest-armor.base.1506019",
+            "tier": "0",
+            "rollValues": [
+              13
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 0,
+            "affixId": "equipment.str-chest-armor.prefix.105600280",
+            "tier": "0",
+            "rollValues": [
+              76
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 1,
+            "affixId": "equipment.str-chest-armor.prefix.119600180",
+            "tier": "0",
+            "rollValues": [
+              26
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 2,
+            "affixId": "equipment.str-chest-armor.prefix.109600380",
+            "tier": "0",
+            "rollValues": [
+              78
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 0,
+            "affixId": "equipment.str-chest-armor.suffix.120600280",
+            "tier": "0",
+            "rollValues": [
+              24
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 1,
+            "affixId": "equipment.str-chest-armor.suffix.108600480",
+            "tier": "0+",
+            "rollValues": [
+              17
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 2,
+            "affixId": "equipment.str-chest-armor.suffix.140903580",
+            "tier": "0+",
+            "rollValues": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "key": "manual-4",
+        "kind": "legendary",
+        "typeId": "magnus-laws",
+        "baseId": "old-kings-rerebraces",
+        "itemLevel": 87,
+        "legendaryEntryTiers": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "legendaryEntryRolls": [
+          [
+            3266
+          ],
+          [
+            22
+          ],
+          [
+            14
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "legendaryEntryChoiceIds": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": []
+      },
+      {
+        "key": "manual-5",
+        "kind": "legendary",
+        "typeId": "valeries-night-stroll",
+        "baseId": "secret-shadows-shoes",
+        "itemLevel": 89,
+        "legendaryEntryTiers": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "legendaryEntryRolls": [
+          [
+            2602
+          ],
+          [],
+          [],
+          [
+            -15,
+            3,
+            25
+          ],
+          [
+            31
+          ]
+        ],
+        "legendaryEntryChoiceIds": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": []
+      },
+      {
+        "key": "manual-6",
+        "kind": "legendary",
+        "typeId": "coldness-tracers-tear",
+        "baseId": "ripple-pendant",
+        "itemLevel": 90,
+        "legendaryEntryTiers": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "legendaryEntryRolls": [
+          [
+            30
+          ],
+          [
+            15
+          ],
+          [
+            40
+          ],
+          []
+        ],
+        "legendaryEntryChoiceIds": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": []
+      },
+      {
+        "key": "manual-7",
+        "kind": "vorax",
+        "typeId": "vorax-limb-digits",
+        "baseId": "vorax-limb-digits",
+        "itemLevel": 89,
+        "legendaryEntryTiers": [],
+        "legendaryEntryRolls": [],
+        "legendaryEntryChoiceIds": [],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": [
+          {
+            "category": "Base",
+            "slot": 0,
+            "affixId": "vorax.vorax-limb-digits.base.172102900",
+            "tier": "0",
+            "rollValues": [
+              1
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 0,
+            "affixId": "vorax.vorax-limb-digits.prefix.251471480",
+            "tier": "2",
+            "rollValues": [
+              1,
+              -5
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 1,
+            "affixId": "vorax.vorax-limb-digits.prefix.251180580",
+            "tier": "2",
+            "rollValues": [
+              26,
+              35
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 2,
+            "affixId": "vorax.vorax-limb-digits.prefix.251181080",
+            "tier": "0",
+            "rollValues": [
+              1,
+              5
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 0,
+            "affixId": "vorax.vorax-limb-digits.suffix.252180380",
+            "tier": "2",
+            "rollValues": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "key": "manual-8",
+        "kind": "normal",
+        "typeId": "ring",
+        "baseId": "myriad-radiance-ward-ring",
+        "itemLevel": 100,
+        "legendaryEntryTiers": [],
+        "legendaryEntryRolls": [],
+        "legendaryEntryChoiceIds": [],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": [
+          {
+            "category": "Base",
+            "slot": 0,
+            "affixId": "equipment.ring.base.1502100",
+            "tier": "2",
+            "rollValues": [
+              67
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 0,
+            "affixId": "equipment.ring.prefix.115210880",
+            "tier": "1",
+            "rollValues": [
+              1
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 1,
+            "affixId": "equipment.ring.prefix.104210080",
+            "tier": "0",
+            "rollValues": [
+              253
+            ]
+          },
+          {
+            "category": "Prefix",
+            "slot": 2,
+            "affixId": "equipment.ring.prefix.104210180",
+            "tier": "0",
+            "rollValues": [
+              19
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 0,
+            "affixId": "equipment.ring.suffix.140211480",
+            "tier": "0",
+            "rollValues": [
+              45
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 1,
+            "affixId": "equipment.ring.suffix.140902780",
+            "tier": "0",
+            "rollValues": [
+              5,
+              100,
+              25
+            ]
+          },
+          {
+            "category": "Suffix",
+            "slot": 2,
+            "affixId": "equipment.ring.suffix.108210380",
+            "tier": "0",
+            "rollValues": [
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "key": "manual-9",
+        "kind": "legendary",
+        "typeId": "pantheons-elegy",
+        "baseId": "wayfarer-waistguard",
+        "itemLevel": 89,
+        "legendaryEntryTiers": [
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "legendaryEntryRolls": [
+          [
+            16
+          ],
+          [
+            -16
+          ],
+          [
+            6
+          ],
+          [],
+          [],
+          []
+        ],
+        "legendaryEntryChoiceIds": [
+          null,
+          null,
+          null,
+          "52534361",
+          "52534331",
+          "55534311"
+        ],
+        "stitchedLegendaryId": null,
+        "stitchedLegendaryTier": null,
+        "remarkName": null,
+        "affixes": []
+      }
+    ],
+    "equipped": [
+      "manual-0",
+      "manual-1",
+      "manual-2",
+      "manual-3",
+      "manual-4",
+      "manual-5",
+      "manual-6",
+      "manual-7",
+      "manual-8",
+      "manual-9"
+    ]
+  },
+  "skills": {
+    "rows": [
+      {
+        "isPassive": false,
+        "row": 0,
+        "skillId": "Serpent_Beam",
+        "level": 20,
+        "supports": [
+          {
+            "skillId": "Overload",
+            "level": 20
+          },
+          {
+            "skillId": "Blazing_Scorch",
+            "level": 20
+          },
+          {
+            "skillId": "Additional_Ignite",
+            "level": 20
+          },
+          {
+            "skillId": "Cataclysm",
+            "level": 20
+          },
+          {
+            "skillId": "Pain_Amplification",
+            "level": 20
+          }
+        ]
+      },
+      {
+        "isPassive": false,
+        "row": 1,
+        "skillId": "Safeguard_Ring",
+        "level": 20,
+        "supports": [
+          null,
+          {
+            "skillId": "Extended_Duration",
+            "level": 20
+          },
+          {
+            "skillId": "Iron_Fortification",
+            "level": 20
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "isPassive": false,
+        "row": 2,
+        "skillId": "Aim",
+        "level": 20,
+        "supports": [
+          null,
+          {
+            "skillId": "Cooldown_Reduction",
+            "level": 20
+          },
+          {
+            "skillId": "Mass_Effect",
+            "level": 20
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "isPassive": false,
+        "row": 3,
+        "skillId": "模组：鼠人强袭队长",
+        "level": 20,
+        "supports": [
+          null,
+          {
+            "skillId": "Exhaustion",
+            "level": 20
+          },
+          {
+            "skillId": "Modularization_Shared_Burden_Magnificent",
+            "rank": 1
+          },
+          {
+            "skillId": "Sluggish",
+            "level": 20
+          },
+          {
+            "skillId": "Modularization_Sever_Noble",
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "isPassive": false,
+        "row": 4,
+        "skillId": "Ominous",
+        "level": 20,
+        "supports": [
+          null,
+          {
+            "skillId": "Deepened_Curse",
+            "level": 20
+          },
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "isPassive": true,
+        "row": 0,
+        "skillId": "Precise_Steadfast",
+        "level": 20,
+        "supports": [
+          {
+            "skillId": "Aura_Amplification",
+            "level": 20
+          },
+          {
+            "skillId": "Restrain",
+            "level": 20
+          },
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "isPassive": true,
+        "row": 1,
+        "skillId": "Rejuvenation",
+        "level": 20,
+        "supports": [
+          {
+            "skillId": "Aura_Amplification",
+            "level": 20
+          },
+          {
+            "skillId": "Restrain",
+            "level": 20
+          },
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "isPassive": true,
+        "row": 2,
+        "skillId": "Precise_Flame_Focus",
+        "level": 20,
+        "supports": [
+          {
+            "skillId": "Focus_Buff",
+            "level": 20
+          },
+          {
+            "skillId": "Restrain",
+            "level": 20
+          },
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "isPassive": true,
+        "row": 3,
+        "skillId": "Precise_Charged_Flames",
+        "level": 20,
+        "supports": [
+          {
+            "skillId": "Aura_Amplification",
+            "level": 20
+          },
+          {
+            "skillId": "Restrain",
+            "level": 20
+          },
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  "talents": {
+    "slots": [
+      {
+        "slotNumber": 1,
+        "boardId": "Goddess_of_Deception",
+        "nodes": [
+          {
+            "nodeId": "n-0-2",
+            "points": 3
+          },
+          {
+            "nodeId": "n-1-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-1-2",
+            "points": 3
+          },
+          {
+            "nodeId": "n-2-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-2-2",
+            "points": 1
+          },
+          {
+            "nodeId": "n-3-3",
+            "points": 3
+          },
+          {
+            "nodeId": "n-4-0",
+            "points": 3
+          },
+          {
+            "nodeId": "n-4-3",
+            "points": 1
+          },
+          {
+            "nodeId": "n-5-0",
+            "points": 3
+          },
+          {
+            "nodeId": "n-6-0",
+            "points": 1
+          }
+        ],
+        "coreIds": [
+          "c-12-2",
+          "c-24-0"
+        ]
+      },
+      {
+        "slotNumber": 2,
+        "boardId": "Psychic",
+        "nodes": [
+          {
+            "nodeId": "n-0-0",
+            "points": 3
+          },
+          {
+            "nodeId": "n-1-0",
+            "points": 3
+          },
+          {
+            "nodeId": "n-2-0",
+            "points": 3
+          },
+          {
+            "nodeId": "n-3-0",
+            "points": 1
+          },
+          {
+            "nodeId": "n-3-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-3-3",
+            "points": 3
+          },
+          {
+            "nodeId": "n-4-0",
+            "points": 3
+          },
+          {
+            "nodeId": "n-4-1",
+            "points": 1
+          },
+          {
+            "nodeId": "n-4-3",
+            "points": 3
+          },
+          {
+            "nodeId": "n-5-0",
+            "points": 3
+          },
+          {
+            "nodeId": "n-5-2",
+            "points": 3
+          },
+          {
+            "nodeId": "n-5-3",
+            "points": 1
+          },
+          {
+            "nodeId": "n-6-0",
+            "points": 1
+          },
+          {
+            "nodeId": "n-6-2",
+            "points": 1
+          }
+        ],
+        "coreIds": [
+          "c-24-0"
+        ]
+      },
+      {
+        "slotNumber": 3,
+        "boardId": "Lich",
+        "nodes": [
+          {
+            "nodeId": "n-0-2",
+            "points": 3
+          },
+          {
+            "nodeId": "n-1-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-1-2",
+            "points": 3
+          },
+          {
+            "nodeId": "n-2-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-4-4",
+            "points": 3
+          },
+          {
+            "nodeId": "n-5-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-5-4",
+            "points": 3
+          },
+          {
+            "nodeId": "n-6-0",
+            "points": 1
+          },
+          {
+            "nodeId": "n-6-1",
+            "points": 1
+          },
+          {
+            "nodeId": "n-6-4",
+            "points": 1
+          }
+        ],
+        "coreIds": []
+      },
+      {
+        "slotNumber": 4,
+        "boardId": "Warlord",
+        "nodes": [
+          {
+            "nodeId": "n-0-2",
+            "points": 3
+          },
+          {
+            "nodeId": "n-1-2",
+            "points": 3
+          },
+          {
+            "nodeId": "n-2-4",
+            "points": 3
+          },
+          {
+            "nodeId": "n-3-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-3-4",
+            "points": 3
+          },
+          {
+            "nodeId": "n-4-1",
+            "points": 1
+          },
+          {
+            "nodeId": "n-4-4",
+            "points": 3
+          },
+          {
+            "nodeId": "n-5-1",
+            "points": 3
+          },
+          {
+            "nodeId": "n-5-4",
+            "points": 3
+          },
+          {
+            "nodeId": "n-6-1",
+            "points": 1
+          },
+          {
+            "nodeId": "n-6-3",
+            "points": 1
+          },
+          {
+            "nodeId": "n-6-4",
+            "points": 1
+          }
+        ],
+        "coreIds": [
+          "c-24-0"
+        ]
+      }
+    ]
+  },
+  "configuration": {
+    "monsterArmor": 27273,
+    "monsterResistancePercent": 30
+  },
+  "divinitySlates": [
+    {
+      "kind": 0,
+      "slateId": "deception",
+      "displayName": "欺诈之神的神格",
+      "icon": "slate_deception_Z1.png",
+      "shapeName": "Z 型（左）",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 2
+        },
+        {
+          "row": 0,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 0
+        }
+      ],
+      "effectLines": [],
+      "effectCap": null,
+      "categoryId": "deception",
+      "instanceId": "slate-0",
+      "shapeId": "manual-0",
+      "anchorRow": 0,
+      "anchorColumn": 1,
+      "selections": [
+        {
+          "id": "divinity.slate.53060500",
+          "text": "每拥有 +2% 点燃、凋零、创伤几率，分别 +1% 点燃、凋零、创伤伤害",
+          "cap": 1,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "暗影术士"
+        },
+        {
+          "id": "divinity.slate.52050200",
+          "text": "+18 每秒施加加剧值\n敌人加剧值达到上限时，-8% 所有抗性",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "异能者"
+        },
+        {
+          "id": "divinity.slate.50030200",
+          "text": "+4% 移动速度\n+12% 技能范围",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 1,
+          "sourceLabel": "欺诈之神"
+        },
+        {
+          "id": "divinity.slate.54070100",
+          "text": "+1 全部技能等级",
+          "cap": 1,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "巫妖"
+        },
+        {
+          "id": "divinity.slate.54070200",
+          "text": "+8% 冷却回复速度\n+1 充能点数上限",
+          "cap": 1,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "巫妖"
+        }
+      ],
+      "itemLevel": 89
+    },
+    {
+      "kind": 1,
+      "slateId": "pedigree_of_gods",
+      "displayName": "神之谱系",
+      "icon": "legendary_pedigree_of_gods.png",
+      "shapeName": "神之谱系",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 0
+        },
+        {
+          "row": 0,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 0
+        },
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        }
+      ],
+      "effectLines": [
+        "<小型天赋或中型天赋>",
+        "<小型天赋或中型天赋>",
+        "<中型天赋或一级核心天赋>",
+        "<二级核心天赋>"
+      ],
+      "effectCap": 1,
+      "categoryId": "",
+      "instanceId": "slate-1",
+      "shapeId": "manual-1",
+      "anchorRow": 1,
+      "anchorColumn": 3,
+      "selections": [
+        {
+          "id": "divinity.slate.23040500",
+          "text": "+3% 最大护盾",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "德鲁伊"
+        },
+        {
+          "id": "divinity.slate.60040400",
+          "text": "+8% 屏障吸收量",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "机械之神"
+        },
+        {
+          "id": "divinity.core.53001400",
+          "text": "拥有迷踪时，+40% 控制类状态效果；额外 +25% 异常伤害",
+          "cap": 1,
+          "coreLevel": 2,
+          "netherKind": null,
+          "talentKind": 3,
+          "sourceLabel": "暗影术士"
+        },
+        {
+          "id": "divinity.core.11001400",
+          "text": "对非物理伤害，+25% 护甲有效率",
+          "cap": 1,
+          "coreLevel": 2,
+          "netherKind": null,
+          "talentKind": 3,
+          "sourceLabel": "勇者"
+        }
+      ],
+      "itemLevel": 82
+    },
+    {
+      "kind": 2,
+      "slateId": "contamination",
+      "displayName": "冥王的神格：侵染",
+      "icon": "divinity_contamination.png",
+      "shapeName": "冥王的神格：侵染",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "将冥王的神格中全部烙印天赋投影至与其直接相邻的神格石板上，-88% 投影后的天赋效果"
+      ],
+      "effectCap": null,
+      "categoryId": "",
+      "instanceId": "slate-2",
+      "shapeId": "manual-2",
+      "anchorRow": 2,
+      "anchorColumn": 1,
+      "selections": [
+        {
+          "id": "divinity.nether-king.90000208",
+          "text": "+50% 恶兆累计效率",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": 3,
+          "talentKind": null,
+          "sourceLabel": "冥王"
+        },
+        {
+          "id": "divinity.nether-king.90000204",
+          "text": "免疫瘫痪与减速",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": 3,
+          "talentKind": null,
+          "sourceLabel": "冥王"
+        },
+        {
+          "id": "divinity.nether-king.92100010",
+          "text": "收割时，20% 几率触发 1 级灼热波纹，间隔 2 秒",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": 3,
+          "talentKind": null,
+          "sourceLabel": "冥王"
+        },
+        null,
+        null
+      ],
+      "itemLevel": 90,
+      "growthDirection225": "两端",
+      "infectionActive225": false,
+      "fixedCount226": 2
+    },
+    {
+      "kind": 1,
+      "slateId": "sparks_of_moth_fire",
+      "displayName": "星星蛾火",
+      "icon": "legendary_sparks_of_moth_fire.png",
+      "shapeName": "星星蛾火",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "复制上侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+        "复制左侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+        "复制下侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+        "复制右侧相邻石板的最后一条天赋到该石板，无法复制核心天赋"
+      ],
+      "effectCap": 3,
+      "categoryId": "",
+      "instanceId": "slate-3",
+      "shapeId": "manual-3",
+      "anchorRow": 2,
+      "anchorColumn": 0,
+      "selections": [
+        {
+          "id": "copy.2",
+          "copyDirection": 2,
+          "text": "复制下侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+          "sourceLabel": "方向"
+        }
+      ],
+      "itemLevel": 93
+    },
+    {
+      "kind": 1,
+      "slateId": "sparks_of_moth_fire",
+      "displayName": "星星蛾火",
+      "icon": "legendary_sparks_of_moth_fire.png",
+      "shapeName": "星星蛾火",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "复制上侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+        "复制左侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+        "复制下侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+        "复制右侧相邻石板的最后一条天赋到该石板，无法复制核心天赋"
+      ],
+      "effectCap": 3,
+      "categoryId": "",
+      "instanceId": "slate-4",
+      "shapeId": "manual-4",
+      "anchorRow": 2,
+      "anchorColumn": 2,
+      "selections": [
+        {
+          "id": "copy.2",
+          "copyDirection": 2,
+          "text": "复制下侧相邻石板的最后一条天赋到该石板，无法复制核心天赋",
+          "sourceLabel": "方向"
+        }
+      ],
+      "itemLevel": 82
+    },
+    {
+      "kind": 1,
+      "slateId": "a_corner_of_divinity",
+      "displayName": "神性一角",
+      "icon": "legendary_a_corner_of_divinity.png",
+      "shapeName": "神性一角",
+      "shapeCells": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 0,
+          "column": 1
+        },
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "<传奇中型天赋>",
+        "<传奇中型天赋>"
+      ],
+      "effectCap": 3,
+      "categoryId": "",
+      "instanceId": "slate-5",
+      "shapeId": "manual-5",
+      "anchorRow": 3,
+      "anchorColumn": 0,
+      "selections": [
+        {
+          "id": "divinity.slate.10070400",
+          "text": "每有 1 层坚韧祝福， +2% 生命自然回复速度\n每有 1 层坚韧祝福，每秒自然回复 25 生命",
+          "cap": 1,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "巨力之神"
+        },
+        {
+          "id": "divinity.slate.52050200",
+          "text": "+18 每秒施加加剧值\n敌人加剧值达到上限时，-8% 所有抗性",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "异能者"
+        }
+      ],
+      "itemLevel": 89
+    },
+    {
+      "kind": 1,
+      "slateId": "fallen_starlight",
+      "displayName": "群星辉陨",
+      "icon": "legendary_fallen_starlight.png",
+      "shapeName": "群星辉陨",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 1
+        },
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "<小型天赋>",
+        "<小型天赋>",
+        "<小型天赋或中型天赋>",
+        "<中型天赋>"
+      ],
+      "effectCap": 3,
+      "categoryId": "",
+      "instanceId": "slate-6",
+      "shapeId": "manual-6",
+      "anchorRow": 3,
+      "anchorColumn": 2,
+      "selections": [
+        {
+          "id": "divinity.slate.12050100",
+          "text": "持双手武器时， +12% 攻击伤害",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "猛袭者"
+        },
+        {
+          "id": "divinity.slate.23040500",
+          "text": "+3% 最大护盾",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "德鲁伊"
+        },
+        {
+          "id": "divinity.slate.53050100",
+          "text": "对被诅咒的目标造成伤害时，+25% 几率使目标瘫痪",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "暗影术士"
+        },
+        {
+          "id": "divinity.slate.52070300",
+          "text": "+16% 迷踪效果",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "异能者"
+        }
+      ],
+      "itemLevel": 86
+    },
+    {
+      "kind": 1,
+      "slateId": "fallen_starlight",
+      "displayName": "群星辉陨",
+      "icon": "legendary_fallen_starlight.png",
+      "shapeName": "群星辉陨",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 1
+        },
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "<小型天赋>",
+        "<小型天赋>",
+        "<小型天赋或中型天赋>",
+        "<中型天赋>"
+      ],
+      "effectCap": 3,
+      "categoryId": "",
+      "instanceId": "slate-7",
+      "shapeId": "manual-7",
+      "anchorRow": 4,
+      "anchorColumn": 3,
+      "selections": [
+        {
+          "id": "divinity.slate.20050100",
+          "text": "+3% 攻击与施法速度",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "狩猎之神"
+        },
+        {
+          "id": "divinity.slate.13010300",
+          "text": "+3% 最大生命\n+3% 最大护盾",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "督军"
+        },
+        {
+          "id": "divinity.slate.11050400",
+          "text": "每有 1 层坚韧祝福， +6% 护甲值",
+          "cap": 1,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "勇者"
+        },
+        {
+          "id": "divinity.slate.50070100",
+          "text": "+1 持续技能等级",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "欺诈之神"
+        }
+      ],
+      "itemLevel": 89
+    },
+    {
+      "kind": 1,
+      "slateId": "fallen_starlight",
+      "displayName": "群星辉陨",
+      "icon": "legendary_fallen_starlight.png",
+      "shapeName": "群星辉陨",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 1
+        },
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "<小型天赋>",
+        "<小型天赋>",
+        "<小型天赋或中型天赋>",
+        "<中型天赋>"
+      ],
+      "effectCap": 3,
+      "categoryId": "",
+      "instanceId": "slate-8",
+      "shapeId": "manual-8",
+      "anchorRow": 5,
+      "anchorColumn": 2,
+      "selections": [
+        {
+          "id": "divinity.slate.20050100",
+          "text": "+3% 攻击与施法速度",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "狩猎之神"
+        },
+        {
+          "id": "divinity.slate.50060400",
+          "text": "+4% 恶化几率",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 0,
+          "sourceLabel": "欺诈之神"
+        },
+        {
+          "id": "divinity.slate.10060300",
+          "text": "+1 坚韧祝福层数上限",
+          "cap": 1,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "巨力之神"
+        },
+        {
+          "id": "divinity.slate.11070500",
+          "text": "每 3000 点护甲， 0.5% 元素抗性，至多 6%\n每 3000 点护甲， 0.5% 腐蚀抗性，至多 6%",
+          "cap": null,
+          "coreLevel": null,
+          "netherKind": null,
+          "talentKind": 2,
+          "sourceLabel": "勇者"
+        }
+      ],
+      "itemLevel": 86
+    },
+    {
+      "kind": 1,
+      "slateId": "when_sparks_set_the_prairie_ablaze",
+      "displayName": "蛾火燎原之刻",
+      "icon": "legendary_when_sparks_set_the_prairie_ablaze.png",
+      "shapeName": "蛾火燎原之刻",
+      "shapeCells": [
+        {
+          "row": 0,
+          "column": 0
+        }
+      ],
+      "effectLines": [
+        "复制所有相邻石板的最后一条天赋到该石板，无法复制核心天赋"
+      ],
+      "effectCap": 1,
+      "categoryId": "",
+      "instanceId": "slate-9",
+      "shapeId": "manual-9",
+      "anchorRow": 4,
+      "anchorColumn": 2,
+      "selections": [],
+      "itemLevel": 85
+    }
+  ],
+  "pactSpirits": [
+    {
+      "slotIndex": 0,
+      "pactSpiritId": "Crossroad_Walker",
+      "ascensionRank": 0,
+      "undeterminedFateId": null,
+      "nodeDestinies": [
+        {
+          "nodeIndex": 3,
+          "destinyId": "Micro_Fate_Strength",
+          "rolls224": [
+            14
+          ]
+        },
+        {
+          "nodeIndex": 4,
+          "destinyId": "Micro_Fate_Strength",
+          "rolls224": [
+            12
+          ]
+        },
+        {
+          "nodeIndex": 2,
+          "destinyId": "Micro_Fate_Dexterity",
+          "rolls224": [
+            12
+          ]
+        },
+        {
+          "nodeIndex": 7,
+          "destinyId": "Kismet_Volcano",
+          "rolls224": [
+            -23,
+            -23
+          ]
+        },
+        {
+          "nodeIndex": 8,
+          "destinyId": "Kismet_Spades",
+          "rolls224": [
+            9
+          ]
+        }
+      ],
+      "extraDestinies": []
+    },
+    {
+      "slotIndex": 1,
+      "pactSpiritId": "Fire_Swordsman",
+      "ascensionRank": 2,
+      "undeterminedFateId": null,
+      "nodeDestinies": [
+        {
+          "nodeIndex": 0,
+          "destinyId": "Micro_Fate_Dexterity",
+          "rolls224": [
+            14
+          ]
+        },
+        {
+          "nodeIndex": 1,
+          "destinyId": "Micro_Fate_Dexterity",
+          "rolls224": [
+            14
+          ]
+        },
+        {
+          "nodeIndex": 6,
+          "destinyId": "Kismet_Scorpion_Stinger",
+          "rolls224": [
+            3
+          ]
+        }
+      ],
+      "extraDestinies": []
+    },
+    {
+      "slotIndex": 2,
+      "pactSpiritId": "Abyssal_King_Soul",
+      "ascensionRank": 0,
+      "undeterminedFateId": null,
+      "nodeDestinies": [
+        {
+          "nodeIndex": 2,
+          "destinyId": "Micro_Fate_Strength",
+          "rolls224": [
+            15
+          ]
+        },
+        {
+          "nodeIndex": 3,
+          "destinyId": "Micro_Fate_Strength",
+          "rolls224": [
+            13
+          ]
+        },
+        {
+          "nodeIndex": 0,
+          "destinyId": "Micro_Fate_Dexterity",
+          "rolls224": [
+            12
+          ]
+        },
+        {
+          "nodeIndex": 7,
+          "destinyId": "Medium_Fate_Reaping_Duration",
+          "rolls224": [
+            24
+          ]
+        }
+      ],
+      "extraDestinies": []
+    }
+  ],
+  "prisms": [
+    {
+      "definitionId": "ethereal-prism-fiery-fantasy",
+      "isInverse": false,
+      "isInstalled": true,
+      "itemLevel": 89,
+      "plasticity": 0,
+      "boardSlotNumber": 3,
+      "nodeId": "n-5-0",
+      "prismColumn": 5,
+      "prismRow": 0,
+      "affixIds": [
+        "1214308071",
+        "1214300291",
+        "1214310011"
+      ]
+    }
+  ],
+  "tlfExtras": {
+    "version": 1,
+    "inputs": {
+      "version": 1,
+      "profile": null,
+      "activationMedia": [
+        {
+          "row": 1,
+          "supportSlot": 1,
+          "hostSkillId": "Safeguard_Ring",
+          "name": "触媒：护盾",
+          "level": 20,
+          "bonusLevel": 2,
+          "bonusKind": "cooldown_recovery",
+          "bonusPct": 19,
+          "parameters": {
+            "shield": 42,
+            "interval": 0.1
+          }
+        },
+        {
+          "row": 2,
+          "supportSlot": 1,
+          "hostSkillId": "Aim",
+          "name": "触媒：预备",
+          "level": 20,
+          "bonusLevel": 2,
+          "bonusKind": "cooldown_recovery",
+          "bonusPct": 13,
+          "parameters": {
+            "interval": 6
+          }
+        },
+        {
+          "row": 3,
+          "supportSlot": 1,
+          "hostSkillId": "模组：鼠人强袭队长",
+          "name": "触媒：召唤物",
+          "level": 20,
+          "bonusLevel": 2,
+          "bonusKind": null,
+          "bonusPct": null,
+          "parameters": {
+            "summonMore": 28
+          }
+        },
+        {
+          "row": 4,
+          "supportSlot": 1,
+          "hostSkillId": "Ominous",
+          "name": "触媒：护盾",
+          "level": 20,
+          "bonusLevel": 2,
+          "bonusKind": "cooldown_recovery",
+          "bonusPct": 20,
+          "parameters": {
+            "shield": 35,
+            "interval": 0.1
+          }
+        }
+      ],
+      "removedArchiveSlots": [],
+      "memory222": {
+        "version": 1,
+        "archive": null,
+        "origins": [
+          null,
+          null,
+          null
+        ]
+      },
+      "gearDetails": {
+        "manual-0": {
+          "corroded": null,
+          "base": [],
+          "fragrance": [],
+          "special": [
+            "敌人加剧值达到上限时，−10%所有抗性"
+          ]
+        },
+        "manual-1": {
+          "corroded": null,
+          "base": [],
+          "fragrance": [],
+          "special": [
+            "敌人加剧值达到上限时，−10%所有抗性"
+          ]
+        },
+        "manual-2": {
+          "corroded": true,
+          "base": [],
+          "fragrance": [],
+          "special": []
+        },
+        "manual-3": {
+          "corroded": true,
+          "base": [],
+          "fragrance": [],
+          "special": []
+        },
+        "manual-4": {
+          "corroded": true,
+          "base": [
+            "+1 坚韧祝福层数上限"
+          ],
+          "fragrance": [],
+          "special": []
+        },
+        "manual-5": {
+          "corroded": true,
+          "base": [
+            "移动时，触发20级石肤术，间隔2秒"
+          ],
+          "fragrance": [],
+          "special": []
+        },
+        "manual-6": {
+          "corroded": true,
+          "base": [
+            "免疫元素异常状态"
+          ],
+          "fragrance": [],
+          "special": []
+        },
+        "manual-7": {
+          "corroded": null,
+          "base": [],
+          "fragrance": [],
+          "special": [
+            "灵猫步伐：+40%移动速度",
+            "灵猫步伐：每拥有1层任意祝福，+24%收割回复速度，上限12层"
+          ]
+        },
+        "manual-9": {
+          "corroded": true,
+          "base": [
+            "背水一战"
+          ],
+          "fragrance": [],
+          "special": []
+        }
+      },
+      "talos": [
+        {
+          "name": "塔罗斯：黑洞Ⅲ",
+          "level": 20,
+          "supports": [
+            {
+              "name": "痛楚加剧",
+              "tier": ""
+            },
+            {
+              "name": "击败冷却",
+              "tier": ""
+            },
+            null
+          ]
+        },
+        {
+          "name": "塔罗斯：冥渊之手Ⅲ",
+          "level": 20,
+          "supports": [
+            {
+              "name": "战术协同",
+              "tier": ""
+            },
+            {
+              "name": "痛楚加剧",
+              "tier": ""
+            },
+            null
+          ]
+        },
+        {
+          "name": "塔罗斯：爆裂燧星Ⅲ",
+          "level": 20,
+          "supports": [
+            {
+              "name": "威压",
+              "tier": ""
+            },
+            {
+              "name": "缴械",
+              "tier": ""
+            },
+            null
+          ]
+        }
+      ]
+    },
+    "ranks": [
+      {
+        "id": "Crossroad_Walker",
+        "slot": 0,
+        "sg": 0,
+        "native": 1
+      },
+      {
+        "id": "Fire_Swordsman",
+        "slot": 1,
+        "sg": 2,
+        "native": 4
+      },
+      {
+        "id": "Abyssal_King_Soul",
+        "slot": 2,
+        "sg": 0,
+        "native": 1
+      }
+    ],
+    "config": {
+      "monsterArmor": 27273,
+      "monsterResistancePercent": 30
+    },
+    "bindings": {
+      "manual-0": [
+        "normal",
+        "scepter",
+        "dark-gaze-scepter"
+      ],
+      "manual-1": [
+        "normal",
+        "scepter",
+        "dark-gaze-scepter"
+      ],
+      "manual-2": [
+        "legendary",
+        "suns-embrace",
+        "fallen-knight-helmet"
+      ],
+      "manual-3": [
+        "normal",
+        "str-chest-armor",
+        "rangers-rag"
+      ],
+      "manual-4": [
+        "legendary",
+        "magnus-laws",
+        "old-kings-rerebraces"
+      ],
+      "manual-5": [
+        "legendary",
+        "valeries-night-stroll",
+        "secret-shadows-shoes"
+      ],
+      "manual-6": [
+        "legendary",
+        "coldness-tracers-tear",
+        "ripple-pendant"
+      ],
+      "manual-7": [
+        "vorax",
+        "vorax-limb-digits",
+        "vorax-limb-digits"
+      ],
+      "manual-9": [
+        "legendary",
+        "pantheons-elegy",
+        "wayfarer-waistguard"
+      ]
+    }
+  }
+}

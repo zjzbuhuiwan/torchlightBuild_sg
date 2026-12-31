@@ -208,6 +208,9 @@ public sealed class EquipmentInstance
     /// <summary>实例唯一 id（由 <see cref="EquipmentLoadout"/> 按序号生成，如 <c>e1</c>、<c>e2</c>；未保存草稿为临时 id）。</summary>
     public string InstanceId { get; }
 
+    // SG 的传奇使用占位底材。往返导出时保留此实例导入时的真实底材标识。
+    internal string? ImportedLegendaryBaseId { get; set; }
+
     /// <summary>所属装备类型（如 爪 / 力量头部），决定词缀库与可装备槽位。</summary>
     public EquipmentDefinition Definition { get; }
 

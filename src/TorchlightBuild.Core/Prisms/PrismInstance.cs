@@ -34,6 +34,10 @@ public sealed class PrismInstance
 
     public string InstanceId { get; }
 
+    internal int? ImportedItemLevel { get; set; }
+    internal int? ImportedPlasticity { get; set; }
+    internal System.Text.Json.JsonElement? ImportedMirrorEffectPct { get; set; }
+
     public PrismDefinition Definition { get; }
 
     public bool IsInverse => Definition.IsInverse;

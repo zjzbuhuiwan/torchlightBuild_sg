@@ -25,6 +25,9 @@ namespace TorchlightBuild.Core;
 /// </summary>
 public sealed class BuildState : INotifyPropertyChanged
 {
+    // 扩展只用于文件往返，不参与 SG 计算。
+    internal System.Text.Json.JsonElement? TlfExtras { get; set; }
+
     private int _level = 90;
 
     private double _strength;

@@ -1,5 +1,6 @@
 using System.Text.Encodings.Web;
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 using TorchlightBuild.Core.Equipment;
 using TorchlightBuild.Core.Divinities;
@@ -111,7 +112,7 @@ public static class BuildDataTransfer
                 Key = item.InstanceId,
                 Kind = item.IsLegendary ? "legendary" : item.IsVorax ? "vorax" : "normal",
                 TypeId = item.IsLegendary ? item.Legendary!.Id : item.IsVorax ? item.VoraxLimb!.Id : item.Definition.Id,
-                BaseId = item.Base.Id,
+                BaseId = item.ImportedLegendaryBaseId ?? item.Base.Id,
                 ItemLevel = item.ItemLevel,
                 StitchedLegendaryId = item.StitchedLegendary?.Id,
                 StitchedLegendaryTier = item.StitchedLegendary is not null ? item.StitchedLegendaryTier : null,
@@ -275,6 +276,9 @@ public static class BuildDataTransfer
 
             snapshot.Prisms.Add(new PrismInstanceSnapshot
             {
+                ItemLevel = inst.ImportedItemLevel,
+                Plasticity = inst.ImportedPlasticity,
+                MirrorEffectPct = inst.ImportedMirrorEffectPct,
                 IsInverse = inverse,
                 DefinitionId = inst.Definition.Id,
                 IsInstalled = inst.IsInstalled,
@@ -286,6 +290,11 @@ public static class BuildDataTransfer
             });
         }
 
+        if (state.TlfExtras.HasValue)
+        {
+            var retained = state.Equipment.Library.ToDictionary(item => item.InstanceId, item => item.InstanceId);
+            snapshot.TlfExtras = RemapExtras(state.TlfExtras, retained);
+        }
         return snapshot;
     }
 
@@ -356,6 +365,7 @@ public static class BuildDataTransfer
         MemoryAffixLibrary memoryAffixes = MemoryDatabase.Default.Affixes;
 
         // ==================== 1. 清空原有四类数据 ====================
+        state.TlfExtras = null;
         state.Equipment.ClearLibrary();
 
         for (int pass = 0; pass < 2; pass++)
@@ -562,7 +572,10 @@ public static class BuildDataTransfer
                     continue;
                 }
 
-                state.Prisms.Select(dto.IsInverse, prismDef);
+                var selected = state.Prisms.Select(dto.IsInverse, prismDef);
+                selected.ImportedItemLevel = dto.ItemLevel;
+                selected.ImportedPlasticity = dto.Plasticity;
+                selected.ImportedMirrorEffectPct = dto.MirrorEffectPct?.Clone();
                 for (int i = 0; i < dto.AffixIds.Count && i < 3; i++)
                 {
                     string? affixId = dto.AffixIds[i];
@@ -599,7 +612,7 @@ public static class BuildDataTransfer
                 continue;
             }
 
-            TalentBoardAllocation allocation = state.Talents.SetBoard(slot, board);
+
             var desiredPoints = new Dictionary<string, int>(StringComparer.Ordinal);
             if (slotDto.Nodes is not null)
             {
@@ -612,6 +625,8 @@ public static class BuildDataTransfer
                 }
             }
 
+            board = RestoreMirrorPositions(board, state.Prisms.GetInstalled(true), slot, desiredPoints);
+            TalentBoardAllocation allocation = state.Talents.SetBoard(slot, board);
             PrismBoardContext? prism = state.Prisms.ContextForBoard(slot, allocation.Tree);
             int totalBudget = Math.Max(state.TalentPoints, desiredPoints.Values.Sum());
             for (int pass = 0; pass < 4; pass++)
@@ -667,6 +682,9 @@ public static class BuildDataTransfer
             {
                 continue;
             }
+
+            if (instance.IsLegendary && snapshot.TlfExtras.HasValue && !string.IsNullOrWhiteSpace(itemDto.BaseId))
+                instance.ImportedLegendaryBaseId = itemDto.BaseId;
 
             if (!string.IsNullOrWhiteSpace(itemDto.RemarkName))
             {
@@ -741,6 +759,7 @@ public static class BuildDataTransfer
             }
         }
 
+        state.TlfExtras = RemapExtras(snapshot.TlfExtras, instanceIdMap);
         int equippedCount = 0;
         for (int slot = 0; slot < EquipmentLoadout.SlotCount; slot++)
         {
@@ -1077,6 +1096,50 @@ public static class BuildDataTransfer
         }
     }
 
+    // 逆像能映射到原天赋板的空格。只为存档实际投入且有合法来源的点位创建当前角色的副本。
+    private static TalentBoard RestoreMirrorPositions(TalentBoard board, PrismInstance? mirror, int slot,
+        IReadOnlyDictionary<string, int> points)
+    {
+        if (mirror is null || mirror.BoardSlotNumber != slot) return board;
+        var tree = board.Tree;
+        var nodes = tree.Nodes.ToList();
+        foreach (var source in tree.Nodes)
+        {
+            if (!mirror.RangeShape.Contains(mirror.PrismColumn, mirror.PrismRow, source.Column, source.Row)) continue;
+            int column = PrismBoardContext.MirrorColumn(source.Column);
+            string id = $"n-{column}-{source.Row}";
+            if (!points.ContainsKey(id) || nodes.Any(n => n.Column == column && n.Row == source.Row)) continue;
+            nodes.Add(new TalentTreeNode(id, source.Name, source.Kind, source.MaxPoints, column, source.Row,
+                TalentTreeRules.ColumnThreshold(column), source.Icon, "逆像映射（仅计点数，效果未计算）",
+                isMirrorOnly: true));
+        }
+        if (nodes.Count == tree.Nodes.Count) return board;
+        return new TalentBoard(board.Id, board.Name, board.IsGod, board.GodId, board.GodName, board.Theme,
+            board.Relation, board.Summary, board.PrimaryAttribute, board.Tags, board.Flavor, board.Avatar,
+            new TalentTree(nodes, tree.Edges, tree.CoreNodes), board.Children);
+    }
+
+    // SG 导入会重新生成装备实例 ID，补录词条和底材绑定必须同步迁移。丢弃已删除的实例。
+    private static JsonElement? RemapExtras(JsonElement? extras, IReadOnlyDictionary<string, string> keys)
+    {
+        if (extras is not { ValueKind: JsonValueKind.Object } data) return null;
+        if (!data.TryGetProperty("version", out var version) || version.ValueKind != JsonValueKind.Number
+            || !version.TryGetInt32(out int number) || number != 1) return data.Clone();
+        var root = JsonNode.Parse(data.GetRawText())!.AsObject();
+        void Remap(JsonObject? parent, string field)
+        {
+            if (parent?[field] is not JsonObject original) return;
+            var mapped = new JsonObject();
+            foreach (var pair in original)
+                if (keys.TryGetValue(pair.Key, out string? key))
+                    mapped[key] = pair.Value?.DeepClone();
+            parent[field] = mapped;
+        }
+        Remap(root, "bindings");
+        Remap(root["inputs"] as JsonObject, "gearDetails");
+        return JsonSerializer.SerializeToElement(root);
+    }
+
     private static MemorySlotSnapshot ToMemorySlotSnapshot(MemoryState memory)
         => new()
         {
@@ -1248,6 +1311,9 @@ public sealed record BuildImportSummary(
 
 public sealed class BuildDataSnapshot
 {
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public JsonElement? TlfExtras { get; set; }
+
     public int FormatVersion { get; set; } = BuildDataTransfer.CurrentFormatVersion;
     public string? AppVersion { get; set; }
     public string? ExportedAt { get; set; }
@@ -1325,6 +1391,13 @@ public sealed class PactSpiritExtraDestinySnapshot
 
 public sealed class PrismInstanceSnapshot
 {
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public int? ItemLevel { get; set; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public int? Plasticity { get; set; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public JsonElement? MirrorEffectPct { get; set; }
+
     public bool IsInverse { get; set; }
     public string DefinitionId { get; set; } = string.Empty;
     public bool IsInstalled { get; set; }

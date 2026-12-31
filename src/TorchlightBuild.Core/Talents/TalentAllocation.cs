@@ -124,6 +124,7 @@ public sealed class TalentBoardAllocation
     public bool IsPrerequisiteActive(TalentTreeNode node, PrismBoardContext? prism = null)
     {
         ArgumentNullException.ThrowIfNull(node);
+        if (node.IsMirrorOnly) return prism?.IsMirrorTarget(node) == true;
         if (node.PrerequisiteId is null)
         {
             return true;
@@ -228,7 +229,7 @@ public sealed class TalentBoardAllocation
                 return false;
             }
 
-            if (node.PrerequisiteId is not null && !IsPrerequisiteActive(node, prism))
+            if (!IsPrerequisiteActive(node, prism))
             {
                 return false;
             }
